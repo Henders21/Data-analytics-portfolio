@@ -5,6 +5,12 @@
 ![Certification](https://img.shields.io/badge/CERTIFICATION-BUSINESS_INTELLIGENCE-8250DF?style=for-the-badge)
 ![Portfolio](https://img.shields.io/badge/PORTFOLIO-ACTIVELY_GROWING-F2C811?style=for-the-badge)
 
+## Featured Project
+
+[**A007 | Florida Crash Analysis**](tableau/A007-Florida-Crash-Analysis/) · Excel, Power Query, Tableau
+
+I cleaned Florida crash records and compared crash counts, injuries, and fatalities by location and time of day.
+
 ## Who I Am
 
 My name is Henders Noel. I am developing the technical, analytical, and business intelligence skills needed to build a career in data.
